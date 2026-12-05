@@ -16,6 +16,10 @@
 ![Foot](https://img.shields.io/badge/foot-supported-green.svg)
 ![micro](https://img.shields.io/badge/micro-supported-green.svg)
 
+[![CI](https://github.com/Mark44928/Greenit/actions/workflows/ci.yml/badge.svg)](https://github.com/Mark44928/Greenit/actions/workflows/ci.yml)
+[![Pages](https://github.com/Mark44928/Greenit/actions/workflows/pages.yml/badge.svg)](https://github.com/Mark44928/Greenit/actions/workflows/pages.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Green-injected terminal, editor, and shell theme family. Like energreen but slightly greener — every neutral hue-shifted toward green, every accent a green derivative.
 
 **Generated theme family.** Every artifact is rendered from a single `palette.json` by `gen.py` (stdlib only). Run `make gen` to regenerate, `make check` to verify no drift.
