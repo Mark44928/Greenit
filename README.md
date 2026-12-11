@@ -35,6 +35,12 @@ make list-artifacts     # print every generated path (for dotfile scripts)
 
 Two variants: **Dark** (`greenit`) and **Light** (`greenit-light`).
 
+<!-- screenshots -->
+
+## Screenshots
+
+![Greenit site (live)](docs/screenshot-web.png)
+
 ## Preview
 
 ![Greenit palette preview — Dark and Light variants](assets/palette-preview.svg)
