@@ -39,8 +39,6 @@ Two variants: **Dark** (`greenit`) and **Light** (`greenit-light`).
 
 ## Screenshots
 
-![Greenit site (live)](docs/screenshot-web.png)
-
 ## Preview
 
 ![Greenit palette preview — Dark and Light variants](assets/palette-preview.svg)
