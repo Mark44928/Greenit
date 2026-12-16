@@ -11,46 +11,46 @@ light = ""
 overall = { fg = "#24382C", bg = "#F2F7EF" }
 
 [mgr]
-cwd = { fg = "#7BD88F", bold = true }
-find_keyword = { fg = "#B8CC7A", bold = true, italic = true, underline = true }
-find_position = { fg = "#63C9A8", bg = "reset", bold = true, italic = true }
+cwd = { fg = "#237635", bold = true }
+find_keyword = { fg = "#5A6928", bold = true, italic = true, underline = true }
+find_position = { fg = "#2A7960", bg = "reset", bold = true, italic = true }
 symlink_target = { italic = true }
-marker_copied = { fg = "#7BD88F", bg = "#7BD88F" }
-marker_cut = { fg = "#C07A6E", bg = "#C07A6E" }
-marker_marked = { fg = "#7FD7C4", bg = "#7FD7C4" }
-marker_selected = { fg = "#B8CC7A", bg = "#B8CC7A" }
-count_copied = { fg = "#F2F7EF", bg = "#7BD88F" }
-count_cut = { fg = "#F2F7EF", bg = "#C07A6E" }
-count_selected = { fg = "#F2F7EF", bg = "#B8CC7A" }
+marker_copied = { fg = "#237635", bg = "#237635" }
+marker_cut = { fg = "#9A4F43", bg = "#9A4F43" }
+marker_marked = { fg = "#257665", bg = "#257665" }
+marker_selected = { fg = "#5A6928", bg = "#5A6928" }
+count_copied = { fg = "#F2F7EF", bg = "#237635" }
+count_cut = { fg = "#F2F7EF", bg = "#9A4F43" }
+count_selected = { fg = "#F2F7EF", bg = "#5A6928" }
 border_symbol = "│"
 border_style = { fg = "#56695C" }
 
 [tabs]
-active = { bg = "#7BD88F", bold = true }
+active = { bg = "#237635", bold = true }
 inactive = { fg = "#56695C", bg = "#F2F7EF" }
 sep_inner = { open = "", close = "" }
 sep_outer = { open = "", close = "" }
 
 [mode]
-normal_main = { bg = "#7BD88F", bold = true }
-normal_alt = { fg = "#7BD88F", bg = "#E6EFE2" }
-select_main = { bg = "#C07A6E", bold = true }
-select_alt = { fg = "#C07A6E", bg = "#E6EFE2" }
-unset_main = { bg = "#C07A6E", bold = true }
-unset_alt = { fg = "#C07A6E", bg = "#E6EFE2" }
+normal_main = { bg = "#237635", bold = true }
+normal_alt = { fg = "#237635", bg = "#E6EFE2" }
+select_main = { bg = "#9A4F43", bold = true }
+select_alt = { fg = "#9A4F43", bg = "#E6EFE2" }
+unset_main = { bg = "#9A4F43", bold = true }
+unset_alt = { fg = "#9A4F43", bg = "#E6EFE2" }
 
 [status]
 overall = { fg = "#24382C", bg = "#E6EFE2" }
 
 [filetype]
 rules = [
-	{ mime = "image/*", fg = "#7BD88F" },
-	{ mime = "{audio,video}/*", fg = "#63C9A8" },
-	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#C07A6E" },
-	{ mime = "application/{pdf,doc,rtf}", fg = "#7FD7C4" },
+	{ mime = "image/*", fg = "#237635" },
+	{ mime = "{audio,video}/*", fg = "#2A7960" },
+	{ mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#9A4F43" },
+	{ mime = "application/{pdf,doc,rtf}", fg = "#257665" },
 	{ mime = "vfs/{absent,stale}", fg = "#56695C" },
-	{ url = "*", is = "orphan", bg = "#C07A6E" },
-	{ url = "*", is = "exec", fg = "#7BD88F" },
-	{ url = "*", is = "dummy", bg = "#C07A6E" },
-	{ url = "*/", fg = "#63C9A8" }
+	{ url = "*", is = "orphan", bg = "#9A4F43" },
+	{ url = "*", is = "exec", fg = "#237635" },
+	{ url = "*", is = "dummy", bg = "#9A4F43" },
+	{ url = "*/", fg = "#2A7960" }
 ]

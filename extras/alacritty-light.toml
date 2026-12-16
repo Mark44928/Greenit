@@ -3,9 +3,6 @@
 
 # Install: cp extras/alacritty-light.toml ~/.config/alacritty/themes/greenit-light.toml
 # Then add `import = ["~/.../greenit-light.toml"]` to alacritty.toml
-{{else}}
-# Install: cp extras/alacritty.toml ~/.config/alacritty/themes/greenit.toml
-# Then add `import = ["~/.../greenit.toml"]` to alacritty.toml
 
 
 [colors.primary]
@@ -22,20 +19,20 @@ foreground = "#24382C"
 
 [colors.normal]
 black   = "#E6EFE2"
-red     = "#C07A6E"
-green   = "#7BD88F"
-yellow  = "#B8CC7A"
-blue    = "#63C9A8"
-magenta = "#A88EA0"
-cyan    = "#7FD7C4"
-white   = "#C9E4CE"
+red     = "#9A4F43"
+green   = "#237635"
+yellow  = "#65762D"
+blue    = "#2A7960"
+magenta = "#755A6D"
+cyan    = "#257665"
+white   = "#56695C"
 
 [colors.bright]
 black   = "#56695C"
-red     = "#E49A8E"
-green   = "#9BEDAF"
-yellow  = "#D4E49A"
-blue    = "#8FE4C4"
-magenta = "#D4B4C0"
-cyan    = "#A7EBDC"
-white   = "#FFFFFF"
+red     = "#8A473C"
+green   = "#206A30"
+yellow  = "#5A6928"
+blue    = "#266C56"
+magenta = "#695162"
+cyan    = "#21695A"
+white   = "#24382C"

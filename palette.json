@@ -1,6 +1,6 @@
 {
   "name": "Greenit",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "variants": {
     "dark": {
       "terminal": {
@@ -55,25 +55,25 @@
         "cursor_text": "#F2F7EF",
         "selection_background": "#E6EFE2",
         "selection_foreground": "#24382C",
-        "url_color": "#63C9A8"
+        "url_color": "#2A7960"
       },
       "ansi": [
         "#E6EFE2",
-        "#C07A6E",
-        "#7BD88F",
-        "#B8CC7A",
-        "#63C9A8",
-        "#A88EA0",
-        "#7FD7C4",
-        "#C9E4CE",
+        "#9A4F43",
+        "#237635",
+        "#65762D",
+        "#2A7960",
+        "#755A6D",
+        "#257665",
         "#56695C",
-        "#E49A8E",
-        "#9BEDAF",
-        "#D4E49A",
-        "#8FE4C4",
-        "#D4B4C0",
-        "#A7EBDC",
-        "#FFFFFF"
+        "#56695C",
+        "#8A473C",
+        "#206A30",
+        "#5A6928",
+        "#266C56",
+        "#695162",
+        "#21695A",
+        "#24382C"
       ],
       "editor": {
         "bg": "#F2F7EF",
@@ -84,12 +84,12 @@
         "bg_hi": "#E6EFE2"
       },
       "accents": {
-        "primary": "#7BD88F",
-        "secondary": "#63C9A8",
-        "yellow": "#B8CC7A",
-        "rose": "#A88EA0",
-        "cyan": "#7FD7C4",
-        "error": "#C07A6E"
+        "primary": "#237635",
+        "secondary": "#2A7960",
+        "yellow": "#5A6928",
+        "rose": "#755A6D",
+        "cyan": "#257665",
+        "error": "#9A4F43"
       }
     }
   }

@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Greenit — theme gallery</title>
 <style>
-  :root{color-scheme:dark light;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--accent:#7BD88F}
+  :root{color-scheme:dark light;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--accent:{{#variant dark}}${P.accents.primary}{{/variant}}}
   *{box-sizing:border-box}
   [hidden]{display:none !important}
   body{margin:0;background:#080d16;color:#d8e6f0;line-height:1.5}
@@ -58,7 +58,7 @@
 
   <div class="controls" id="controls" hidden>
     <label class="search">Search apps, paths and hex colors
-      <input type="search" id="q" placeholder="e.g. kitty, editor, #7BD88F" autocomplete="off" spellcheck="false">
+      <input type="search" id="q" placeholder="e.g. kitty, editor, {{#variant dark}}${P.accents.primary}{{/variant}}" autocomplete="off" spellcheck="false">
     </label>
     <div class="chips" role="group" aria-label="Filter by category">
       <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
@@ -132,6 +132,8 @@
     <div class="app" data-tags="dark light terminal"><b>Alacritty</b><button type="button" class="copy-path" data-copy="extras/alacritty.toml" aria-label="Copy artifact path extras/alacritty.toml" title="Click to copy"><code>extras/alacritty.toml</code></button></div>
     <div class="app" data-tags="dark light terminal"><b>WezTerm</b><button type="button" class="copy-path" data-copy="extras/wezterm.lua" aria-label="Copy artifact path extras/wezterm.lua (both variants)" title="Click to copy"><code>extras/wezterm.lua</code></button></div>
     <div class="app" data-tags="dark light terminal"><b>foot</b><button type="button" class="copy-path" data-copy="foot/greenit-dark.ini" aria-label="Copy artifact path foot/greenit-dark.ini" title="Click to copy"><code>foot/greenit-dark.ini</code></button></div>
+    <div class="app" data-tags="dark light terminal"><b>Xresources</b><button type="button" class="copy-path" data-copy="xresources/greenit-dark" aria-label="Copy artifact path xresources/greenit-dark" title="Click to copy"><code>xresources/greenit-dark</code></button></div>
+    <div class="app" data-tags="dark light editor"><b>VS Code</b><button type="button" class="copy-path" data-copy="vscode/greenit-dark-theme.json" aria-label="Copy artifact path vscode/greenit-dark-theme.json" title="Click to copy"><code>vscode/greenit-dark-theme.json</code></button></div>
     <div class="app" data-tags="dark light terminal"><b>tmux</b><button type="button" class="copy-path" data-copy="tmux/greenit-dark.conf" aria-label="Copy artifact path tmux/greenit-dark.conf" title="Click to copy"><code>tmux/greenit-dark.conf</code></button></div>
     <div class="app" data-tags="dark light terminal"><b>zellij</b><button type="button" class="copy-path" data-copy="zellij/greenit-dark.kdl" aria-label="Copy artifact path zellij/greenit-dark.kdl" title="Click to copy"><code>zellij/greenit-dark.kdl</code></button></div>
     <div class="app" data-tags="dark light editor"><b>Vim / Neovim</b><button type="button" class="copy-path" data-copy="colors/greenit.vim" aria-label="Copy artifact path colors/greenit.vim (both variants)" title="Click to copy"><code>colors/greenit.vim</code></button></div>

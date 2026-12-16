@@ -3,11 +3,10 @@ local M = {}
 M.defaults = {
   theme = "greenit",
   variant = "dark",
-  transparent = false,
 }
 
 function M.greet(name)
-  local message = string.format("hello, %s", name or "grub")
+  local message = string.format("hello, %s", name or "greenie")
   return message
 end
 

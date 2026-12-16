@@ -39,7 +39,7 @@ Uninstall:
 
   -h, --help          show this help
 
-Targets: termux kitty alacritty ghostty wezterm foot vim nvim emacs helix
+Targets: termux kitty alacritty ghostty wezterm foot xresources vim nvim emacs helix
          bat btop micro zellij fish lazygit
 
 Examples:
@@ -109,6 +109,7 @@ target_available() {
         ghostty)   [ -d "$cfg/ghostty" ] || have ghostty ;;
         wezterm)   [ -d "$cfg/wezterm" ] || [ -f "$HOME/.wezterm.lua" ] || have wezterm ;;
         foot)      [ -d "$cfg/foot" ] || have foot ;;
+        xresources) [ -f "$HOME/.Xresources" ] || [ -f "$HOME/.Xdefaults" ] || have xrdb ;;
         vim)       [ -d "$HOME/.vim" ] || [ -f "$HOME/.vimrc" ] || have vim ;;
         nvim)      [ -d "$cfg/nvim" ] || have nvim ;;
         emacs)     [ -d "$HOME/.emacs.d" ] || [ -d "$cfg/emacs" ] || have emacs ;;
@@ -131,6 +132,7 @@ target_label() {
         ghostty) echo "Ghostty (theme include)" ;;
         wezterm) echo "WezTerm (theme module)" ;;
         foot) echo "foot (theme include)" ;;
+        xresources) echo "Xresources (~/.Xresources)" ;;
         vim) echo "Vim (both variants)" ;;
         nvim) echo "Neovim (both variants)" ;;
         emacs) echo "Emacs (both variants)" ;;
@@ -145,7 +147,7 @@ target_label() {
     esac
 }
 
-ALL_TARGETS="termux kitty alacritty ghostty wezterm foot vim nvim emacs helix bat btop micro zellij fish lazygit"
+ALL_TARGETS="termux kitty alacritty ghostty wezterm foot xresources vim nvim emacs helix bat btop micro zellij fish lazygit"
 
 if [ "$LIST" = "1" ]; then
     printf '%-12s %-8s %s\n' "TARGET" "STATUS" "DETAIL"
@@ -314,7 +316,7 @@ for t in $SELECTED; do
         ghostty)
             src="$REPO_DIR/extras/ghostty"; [ "$VARIANT" = "light" ] && src="$REPO_DIR/extras/ghostty-light"
             install_file "$src" "$cfg/ghostty/$THEME$SFX"
-            printf '  add to ghostty config: include = %s\n' "$THEME$SFX"
+            printf '  add to ghostty config: config-file = %s\n' "$cfg/ghostty/$THEME$SFX"
             ;;
         wezterm)
             install_file "$REPO_DIR/extras/wezterm.lua" "$cfg/wezterm/$THEME.lua"
@@ -323,6 +325,9 @@ for t in $SELECTED; do
         foot)
             install_file "$REPO_DIR/foot/$THEME-$VARIANT.ini" "$cfg/foot/$THEME-$VARIANT.ini"
             printf '  add to foot.ini: include=~/.config/foot/%s-%s.ini\n' "$THEME" "$VARIANT"
+            ;;
+        xresources)
+            install_file "$REPO_DIR/xresources/$THEME-$VARIANT" "$HOME/.Xresources"
             ;;
         vim)
             install_file "$REPO_DIR/colors/$THEME.vim" "$HOME/.vim/colors/$THEME.vim"

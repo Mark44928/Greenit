@@ -7,32 +7,32 @@
 # preferred_background: #F2F7EF
 
 fish_color_normal "#24382C"
-fish_color_command "#7BD88F"
-fish_color_param "#63C9A8"
-fish_color_redirection "#7FD7C4"
-fish_color_end "#7BD88F"
-fish_color_error "#C07A6E"
+fish_color_command "#237635"
+fish_color_param "#2A7960"
+fish_color_redirection "#257665"
+fish_color_end "#237635"
+fish_color_error "#9A4F43"
 fish_color_comment "#56695C"
 fish_color_match --background="#E6EFE2"
 fish_color_selection --background="#E6EFE2"
-fish_color_search_match --background="#B8CC7A"
+fish_color_search_match --background="#5A6928"
 fish_color_history_current --bold
 fish_color_cwd "#24382C"
-fish_color_cwd_root "#C07A6E"
+fish_color_cwd_root "#9A4F43"
 fish_color_valid_path --underline
-fish_color_operator "#B8CC7A"
-fish_color_escape "#7FD7C4"
-fish_color_quote "#63C9A8"
-fish_color_keyword "#A88EA0"
-fish_color_option "#7BD88F"
-fish_color_user "#7BD88F"
-fish_color_host "#63C9A8"
-fish_color_host_remote "#C07A6E"
+fish_color_operator "#5A6928"
+fish_color_escape "#257665"
+fish_color_quote "#2A7960"
+fish_color_keyword "#755A6D"
+fish_color_option "#237635"
+fish_color_user "#237635"
+fish_color_host "#2A7960"
+fish_color_host_remote "#9A4F43"
 fish_color_cancel "#F2F7EF" --background="#24382C"
 fish_color_autosuggestion "#56695C"
 
 # Pager colors
-fish_pager_color_prefix "#7BD88F" --bold --underline
+fish_pager_color_prefix "#237635" --bold --underline
 fish_pager_color_completion "#24382C"
-fish_pager_color_description "#63C9A8"
-fish_pager_color_progress "#7BD88F" --background="#E6EFE2" --bold
+fish_pager_color_description "#2A7960"
+fish_pager_color_progress "#237635" --background="#E6EFE2" --bold

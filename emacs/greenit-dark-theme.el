@@ -3,11 +3,11 @@
 ;;; green, every accent a green derivative.
 
 (deftheme greenit-dark
-  "Greenit: a green-injected theme family — {{variant}} variant.
+  "Greenit: a green-injected theme family — dark variant.
 Every neutral is hue-shifted toward green; every accent is a green derivative."
   :family 'greenit
   :kind 'color-scheme
-  :background-mode '{{variant}})
+  :background-mode 'dark)
 
 (custom-theme-set-faces
  'greenit-dark

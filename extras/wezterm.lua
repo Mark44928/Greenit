@@ -1,8 +1,9 @@
--- Greenit Dark — green-injected theme for WezTerm
+-- Greenit (dark + light) — green-injected theme for WezTerm
 -- Install: cp extras/wezterm.lua ~/.config/wezterm/greenit.lua
 --   then in ~/.wezterm.lua:
 --     local greenit = require("greenit")
---     greenit.apply(config)
+--     greenit.apply(config)            -- dark (default)
+--     greenit.apply(config, "light")   -- light variant
 
 local M = {}
 
@@ -31,12 +32,12 @@ local light = {
   selection_bg = "#E6EFE2",
   selection_fg = "#24382C",
   ansi = {
-    "#E6EFE2", "#C07A6E", "#7BD88F", "#B8CC7A",
-    "#63C9A8", "#A88EA0", "#7FD7C4", "#C9E4CE",
+    "#E6EFE2", "#9A4F43", "#237635", "#65762D",
+    "#2A7960", "#755A6D", "#257665", "#56695C",
   },
   brights = {
-    "#56695C", "#E49A8E", "#9BEDAF", "#D4E49A",
-    "#8FE4C4", "#D4B4C0", "#A7EBDC", "#FFFFFF",
+    "#56695C", "#8A473C", "#206A30", "#5A6928",
+    "#266C56", "#695162", "#21695A", "#24382C",
   },
 }
 

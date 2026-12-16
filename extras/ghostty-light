@@ -1,30 +1,29 @@
 # Greenit light — green-injected terminal theme
 
-# Install: append to ~/.config/ghostty/config, or:
-#   include = $HOME/Greenit/extras/ghostty-light
-{{else}}
-# Install: append to ~/.config/ghostty/config, or:
-#   include = $HOME/Greenit/extras/ghostty
+# Install: from ~/.config/ghostty/config:
+#   config-file = ~/Greenit/extras/ghostty-light
 
 
 background = #F2F7EF
 foreground = #24382C
 cursor-color = #24382C
 cursor-text = #F2F7EF
+selection-background = #E6EFE2
+selection-foreground = #24382C
 
 palette = 0=#E6EFE2
-palette = 1=#C07A6E
-palette = 2=#7BD88F
-palette = 3=#B8CC7A
-palette = 4=#63C9A8
-palette = 5=#A88EA0
-palette = 6=#7FD7C4
-palette = 7=#C9E4CE
+palette = 1=#9A4F43
+palette = 2=#237635
+palette = 3=#65762D
+palette = 4=#2A7960
+palette = 5=#755A6D
+palette = 6=#257665
+palette = 7=#56695C
 palette = 8=#56695C
-palette = 9=#E49A8E
-palette = 10=#9BEDAF
-palette = 11=#D4E49A
-palette = 12=#8FE4C4
-palette = 13=#D4B4C0
-palette = 14=#A7EBDC
-palette = 15=#FFFFFF
+palette = 9=#8A473C
+palette = 10=#206A30
+palette = 11=#5A6928
+palette = 12=#266C56
+palette = 13=#695162
+palette = 14=#21695A
+palette = 15=#24382C

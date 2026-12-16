@@ -14,65 +14,65 @@
 	<key>Ansi 1 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.753</real>
+		<real>0.604</real>
 		<key>Green Component</key>
-		<real>0.478</real>
+		<real>0.310</real>
 		<key>Blue Component</key>
-		<real>0.431</real>
+		<real>0.263</real>
 	</dict>
 	<key>Ansi 2 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.482</real>
+		<real>0.137</real>
 		<key>Green Component</key>
-		<real>0.847</real>
+		<real>0.463</real>
 		<key>Blue Component</key>
-		<real>0.561</real>
+		<real>0.208</real>
 	</dict>
 	<key>Ansi 3 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.722</real>
+		<real>0.396</real>
 		<key>Green Component</key>
-		<real>0.800</real>
+		<real>0.463</real>
 		<key>Blue Component</key>
-		<real>0.478</real>
+		<real>0.176</real>
 	</dict>
 	<key>Ansi 4 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.388</real>
+		<real>0.165</real>
 		<key>Green Component</key>
-		<real>0.788</real>
+		<real>0.475</real>
 		<key>Blue Component</key>
-		<real>0.659</real>
+		<real>0.376</real>
 	</dict>
 	<key>Ansi 5 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.659</real>
+		<real>0.459</real>
 		<key>Green Component</key>
-		<real>0.557</real>
+		<real>0.353</real>
 		<key>Blue Component</key>
-		<real>0.627</real>
+		<real>0.427</real>
 	</dict>
 	<key>Ansi 6 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.498</real>
+		<real>0.145</real>
 		<key>Green Component</key>
-		<real>0.843</real>
+		<real>0.463</real>
 		<key>Blue Component</key>
-		<real>0.769</real>
+		<real>0.396</real>
 	</dict>
 	<key>Ansi 7 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.788</real>
+		<real>0.337</real>
 		<key>Green Component</key>
-		<real>0.894</real>
+		<real>0.412</real>
 		<key>Blue Component</key>
-		<real>0.808</real>
+		<real>0.361</real>
 	</dict>
 	<key>Ansi 8 Color</key>
 	<dict>
@@ -86,65 +86,65 @@
 	<key>Ansi 9 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.894</real>
+		<real>0.541</real>
 		<key>Green Component</key>
-		<real>0.604</real>
+		<real>0.278</real>
 		<key>Blue Component</key>
-		<real>0.557</real>
+		<real>0.235</real>
 	</dict>
 	<key>Ansi 10 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.608</real>
+		<real>0.125</real>
 		<key>Green Component</key>
-		<real>0.929</real>
+		<real>0.416</real>
 		<key>Blue Component</key>
-		<real>0.686</real>
+		<real>0.188</real>
 	</dict>
 	<key>Ansi 11 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.831</real>
+		<real>0.353</real>
 		<key>Green Component</key>
-		<real>0.894</real>
+		<real>0.412</real>
 		<key>Blue Component</key>
-		<real>0.604</real>
+		<real>0.157</real>
 	</dict>
 	<key>Ansi 12 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.561</real>
+		<real>0.149</real>
 		<key>Green Component</key>
-		<real>0.894</real>
+		<real>0.424</real>
 		<key>Blue Component</key>
-		<real>0.769</real>
+		<real>0.337</real>
 	</dict>
 	<key>Ansi 13 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.831</real>
+		<real>0.412</real>
 		<key>Green Component</key>
-		<real>0.706</real>
+		<real>0.318</real>
 		<key>Blue Component</key>
-		<real>0.753</real>
+		<real>0.384</real>
 	</dict>
 	<key>Ansi 14 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>0.655</real>
+		<real>0.129</real>
 		<key>Green Component</key>
-		<real>0.922</real>
+		<real>0.412</real>
 		<key>Blue Component</key>
-		<real>0.863</real>
+		<real>0.353</real>
 	</dict>
 	<key>Ansi 15 Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>1.000</real>
+		<real>0.141</real>
 		<key>Green Component</key>
-		<real>1.000</real>
+		<real>0.220</real>
 		<key>Blue Component</key>
-		<real>1.000</real>
+		<real>0.173</real>
 	</dict>
 	<key>Background Color</key>
 	<dict>
@@ -158,11 +158,11 @@
 	<key>Bold Color</key>
 	<dict>
 		<key>Red Component</key>
-		<real>1.000</real>
+		<real>0.141</real>
 		<key>Green Component</key>
-		<real>1.000</real>
+		<real>0.220</real>
 		<key>Blue Component</key>
-		<real>1.000</real>
+		<real>0.173</real>
 	</dict>
 	<key>Cursor Color</key>
 	<dict>

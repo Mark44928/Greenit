@@ -1,10 +1,15 @@
 # Greenit dark — green-injected terminal theme
 
+# Install: from ~/.config/ghostty/config:
+#   config-file = ~/Greenit/extras/ghostty
+
 
 background = #0C1F17
 foreground = #C9E4CE
 cursor-color = #C9E4CE
 cursor-text = #0C1F17
+selection-background = #122A1F
+selection-foreground = #C9E4CE
 
 palette = 0=#1A331C
 palette = 1=#A88EA0

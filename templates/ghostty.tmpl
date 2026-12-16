@@ -1,16 +1,18 @@
 # Greenit ${variant} — green-injected terminal theme
 {{#if is_light}}
-# Install: append to ~/.config/ghostty/config, or:
-#   include = $HOME/Greenit/extras/ghostty-light
-{{else}}
-# Install: append to ~/.config/ghostty/config, or:
-#   include = $HOME/Greenit/extras/ghostty
+# Install: from ~/.config/ghostty/config:
+#   config-file = ~/Greenit/extras/ghostty-light
+{{#else}}
+# Install: from ~/.config/ghostty/config:
+#   config-file = ~/Greenit/extras/ghostty
 {{/if}}
 
 background = ${P.terminal.background}
 foreground = ${P.terminal.foreground}
 cursor-color = ${P.terminal.cursor}
 cursor-text = ${P.terminal.cursor_text}
+selection-background = ${P.terminal.selection_background}
+selection-foreground = ${P.terminal.selection_foreground}
 
 palette = 0=${P.ansi[0]}
 palette = 1=${P.ansi[1]}

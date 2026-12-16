@@ -36,29 +36,41 @@ else
   let s:term = 0
 endif
 
-" ---- palette (per variant) ----
-" dark: bg #0C1F17 surface #122A1F fg #C9E4CE comment #78997F
+" ---- palette (per variant, rendered from palette.json) ----
+" dark:  bg #0C1F17 surface #122A1F fg #C9E4CE comment #78997F
+"        accents: primary #7BD88F secondary #63C9A8 yellow #B8CC7A
+"                 rose #A88EA0 cyan #7FD7C4 error #C07A6E
 " light: bg #F2F7EF surface #E6EFE2 fg #24382C comment #56695C
-" accents (both): primary #7BD88F secondary #63C9A8 yellow #B8CC7A
-"   rose #A88EA0 cyan #7FD7C4 error #C07A6E
+"        accents: primary #237635 secondary #2A7960 yellow #5A6928
+"                 rose #755A6D cyan #257665 error #9A4F43
+" The cterm=256 fallbacks below are each variant's nearest 256-color
+" palette matches (same mapping exa/less use), never a shared set.
+
 
 if s:light
   let s:bg   = '#F2F7EF'
   let s:surf = '#E6EFE2'
   let s:fg   = '#24382C'
   let s:cm   = '#56695C'
-  let s:p    = '#7BD88F'
-  let s:s    = '#63C9A8'
-  let s:y    = '#B8CC7A'
-  let s:r    = '#A88EA0'
-  let s:c    = '#7FD7C4'
-  let s:e    = '#C07A6E'
+  let s:p    = '#237635'
+  let s:s    = '#2A7960'
+  let s:y    = '#5A6928'
+  let s:r    = '#755A6D'
+  let s:c    = '#257665'
+  let s:e    = '#9A4F43'
   let s:bg_hi   = '#E6EFE2'
   let s:bor     = '#A8BFAF'
   let s:sha     = 'rgba(0,0,0,.25)'
-  let s:ct_bg   = 194
-  let s:ct_fg   = 59
-  let s:ct_surf = 194
+  let s:ct_bg   = 255
+  let s:ct_fg   = 236
+  let s:ct_surf = 254
+  let s:ct_cm   = 59
+  let s:ct_p    = 29
+  let s:ct_s    = 29
+  let s:ct_y    = 58
+  let s:ct_r    = 242
+  let s:ct_c    = 29
+  let s:ct_e    = 95
 else
   let s:bg   = '#0C1F17'
   let s:surf = '#122A1F'
@@ -74,18 +86,16 @@ else
   let s:bor     = '#78997F'
   let s:sha     = 'rgba(0,0,0,.45)'
   let s:ct_bg   = 233
-  let s:ct_fg   = 151
-  let s:ct_surf = 235
+  let s:ct_fg   = 188
+  let s:ct_surf = 234
+  let s:ct_cm   = 102
+  let s:ct_p    = 114
+  let s:ct_s    = 79
+  let s:ct_y    = 150
+  let s:ct_r    = 139
+  let s:ct_c    = 116
+  let s:ct_e    = 137
 endif
-
-" shared accent cterm 256 fallbacks
-let s:ct_cm   = 65
-let s:ct_p    = 77
-let s:ct_s    = 37
-let s:ct_y    = 149
-let s:ct_r    = 175
-let s:ct_c    = 37
-let s:ct_e    = 174
 
 " ---- helper: define a group in both guicolors and cterm ----
 func! s:H(name, guifg, guibg, ctermfg, ctermbg, attr)

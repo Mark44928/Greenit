@@ -1,6 +1,8 @@
 # Greenit ${variant} — exa colors
-# Export: export EXA_COLORS="$(cat exa/greenit-${variant}.colors)"
-# Or source directly: . "$HOME/Greenit/exa/greenit-${variant}.colors"
+# exa reads EXA_COLORS and parses the value as colon-separated key=value
+# pairs, so comments and newlines must be stripped before exporting;
+# the file keeps one pair per line for readability:
+# Export: export EXA_COLORS="$(sed -e '/^#/d' -e '/^[[:space:]]*$/d' exa/greenit-${variant}.colors | paste -sd: -)"
 # Uses 256-color ANSI codes (38;5;nnn) mapped to nearest palette color.
 # File classes (LS_COLORS) plus exa UI metadata (EXA_COLORS).
 

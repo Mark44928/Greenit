@@ -1,0 +1,22 @@
+! Greenit light — Xresources theme (st, xterm, urxvt, ...)
+! Install: cp xresources/greenit-light ~/.Xresources && xrdb ~/.Xresources
+! Or include it from your X resources file.
+*.background: #F2F7EF
+*.foreground: #24382C
+*.cursorColor: #24382C
+*.color0: #E6EFE2
+*.color1: #9A4F43
+*.color2: #237635
+*.color3: #65762D
+*.color4: #2A7960
+*.color5: #755A6D
+*.color6: #257665
+*.color7: #56695C
+*.color8: #56695C
+*.color9: #8A473C
+*.color10: #206A30
+*.color11: #5A6928
+*.color12: #266C56
+*.color13: #695162
+*.color14: #21695A
+*.color15: #24382C

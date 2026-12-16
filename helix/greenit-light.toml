@@ -5,7 +5,7 @@
 "ui.background" = { fg = "#24382C", bg = "#F2F7EF" }
 "ui.background.separator" = { fg = "#56695C" }
 "ui.linenr" = { fg = "#56695C" }
-"ui.linenr.selected" = { fg = "#7BD88F" }
+"ui.linenr.selected" = { fg = "#237635" }
 "ui.statusline" = { fg = "#24382C", bg = "#E6EFE2", bold = true }
 "ui.statusline.inactive" = { fg = "#56695C", bg = "#F2F7EF" }
 "ui.popup" = { bg = "#E6EFE2" }
@@ -14,74 +14,74 @@
 "ui.text" = { fg = "#24382C" }
 "ui.text.focus" = { fg = "#24382C", modifiers = ["bold"] }
 "ui.text.inactive" = "#56695C"
-"ui.text.directory" = { fg = "#7BD88F" }
+"ui.text.directory" = { fg = "#237635" }
 "ui.virtual" = { fg = "#56695C" }
-"ui.selection" = { bg = "#7BD88F" }
-"ui.selection.primary" = { bg = "#7BD88F" }
-"ui.cursor.select" = { bg = "#63C9A8" }
-"ui.cursor.insert" = { bg = "#7FD7C4" }
-"ui.cursor.match" = { fg = "#F2F7EF", bg = "#B8CC7A" }
+"ui.selection" = { bg = "#237635" }
+"ui.selection.primary" = { bg = "#237635" }
+"ui.cursor.select" = { bg = "#2A7960" }
+"ui.cursor.insert" = { bg = "#257665" }
+"ui.cursor.match" = { fg = "#F2F7EF", bg = "#5A6928" }
 "ui.cursor" = { modifiers = ["reversed"] }
 "ui.cursorline.primary" = { bg = "#E6EFE2" }
 "ui.highlight" = { bg = "#E6EFE2" }
 "ui.menu" = { fg = "#24382C", bg = "#E6EFE2" }
-"ui.menu.selected" = { fg = "#F2F7EF", bg = "#7BD88F" }
+"ui.menu.selected" = { fg = "#F2F7EF", bg = "#237635" }
 
-"diagnostic.hint" = { underline = { color = "#7FD7C4", style = "curl" } }
-"diagnostic.info" = { underline = { color = "#63C9A8", style = "curl" } }
-"diagnostic.warning" = { underline = { color = "#B8CC7A", style = "curl" } }
-"diagnostic.error" = { underline = { color = "#C07A6E", style = "curl" } }
+"diagnostic.hint" = { underline = { color = "#257665", style = "curl" } }
+"diagnostic.info" = { underline = { color = "#2A7960", style = "curl" } }
+"diagnostic.warning" = { underline = { color = "#5A6928", style = "curl" } }
+"diagnostic.error" = { underline = { color = "#9A4F43", style = "curl" } }
 "diagnostic.unnecessary" = { modifiers = ["dim"] }
 "diagnostic.deprecated" = { modifiers = ["crossed_out"] }
 
-warning = "#B8CC7A"
-error = "#C07A6E"
-info = "#63C9A8"
-hint = "#7FD7C4"
+warning = "#5A6928"
+error = "#9A4F43"
+info = "#2A7960"
+hint = "#257665"
 
-attribute = "#63C9A8"
-keyword = "#A88EA0"
-"keyword.directive" = "#A88EA0"
-namespace = "#A88EA0"
+attribute = "#2A7960"
+keyword = "#755A6D"
+"keyword.directive" = "#755A6D"
+namespace = "#755A6D"
 punctuation = "#56695C"
-operator = "#B8CC7A"
-special = "#7BD88F"
+operator = "#5A6928"
+special = "#237635"
 variable = "#24382C"
-"variable.builtin" = "#A88EA0"
-type = "#7FD7C4"
-constructor = "#63C9A8"
-function = "#7BD88F"
-"function.macro" = "#7BD88F"
-tag = "#A88EA0"
+"variable.builtin" = "#755A6D"
+type = "#257665"
+constructor = "#2A7960"
+function = "#237635"
+"function.macro" = "#237635"
+tag = "#755A6D"
 comment = "#56695C"
-constant = "#A88EA0"
-string = "#7BD88F"
-"constant.numeric" = "#7FD7C4"
-"constant.character.escape" = "#63C9A8"
-label = "#B8CC7A"
+constant = "#755A6D"
+string = "#237635"
+"constant.numeric" = "#257665"
+"constant.character.escape" = "#2A7960"
+label = "#5A6928"
 tabstop = { modifiers = ["italic"], bg = "#E6EFE2" }
 
-"markup.heading" = { fg = "#7BD88F", modifiers = ["bold"] }
+"markup.heading" = { fg = "#237635", modifiers = ["bold"] }
 "markup.bold" = { modifiers = ["bold"] }
 "markup.italic" = { modifiers = ["italic"] }
 "markup.strikethrough" = { modifiers = ["crossed_out"] }
-"markup.link.url" = { fg = "#7FD7C4", modifiers = ["underlined"] }
-"markup.raw" = "#7BD88F"
+"markup.link.url" = { fg = "#257665", modifiers = ["underlined"] }
+"markup.raw" = "#237635"
 
-"diff.plus" = "#7BD88F"
-"diff.minus" = "#C07A6E"
-"diff.delta" = "#B8CC7A"
+"diff.plus" = "#237635"
+"diff.minus" = "#9A4F43"
+"diff.delta" = "#5A6928"
 
-rainbow = ["#7BD88F", "#63C9A8", "#B8CC7A", "#7FD7C4", "#A88EA0"]
+rainbow = ["#237635", "#2A7960", "#5A6928", "#257665", "#755A6D"]
 
 [palette]
 fg = "#24382C"
 bg = "#F2F7EF"
-primary = "#7BD88F"
-secondary = "#63C9A8"
-yellow = "#B8CC7A"
-rose = "#A88EA0"
-cyan = "#7FD7C4"
-error = "#C07A6E"
+primary = "#237635"
+secondary = "#2A7960"
+yellow = "#5A6928"
+rose = "#755A6D"
+cyan = "#257665"
+error = "#9A4F43"
 comment = "#56695C"
 surface = "#E6EFE2"
